@@ -1,0 +1,1 @@
+{"name":"Notify – Daily Routine Reminder","short_name":"Notify","description":"A free daily routine reminder app","start_url":"./","display":"standalone","background_color":"#f5f6fb","theme_color":"#635bff","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
